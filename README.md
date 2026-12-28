@@ -1,28 +1,26 @@
-# Homebrew tap
+# OpenSprint Homebrew Tap
 
-## OpenSprint
+The official [Homebrew](https://brew.sh/) tap for [OpenSprint](https://opensprint.marcocodes.com/), a self-hostable issue tracker.
 
-Install the desktop app and CLI on an Apple Silicon Mac with Homebrew.
+## Install
 
 ```sh
 brew install --cask marcomaiermm/tap/opensprint
 ```
 
-Open OpenSprint in Applications or run `opensprint --version` in Terminal.
-The app has an ad hoc signature and Apple has not notarized it. macOS may block the first launch.
+The [OpenSprint cask](Casks/opensprint.rb) installs the desktop app and the `opensprint` CLI on Macs with Apple Silicon.
 
-To switch from the local test cask, run `brew uninstall --cask local/opensprint/opensprint` before installing. Your workspace stays on disk.
+> [!NOTE]
+> Apple hasn’t notarized this build yet. macOS may block the first launch.
 
-### Update
+## Upgrade
 
 ```sh
 brew upgrade --cask marcomaiermm/tap/opensprint
 ```
 
-### Uninstall
+## Uninstall
 
 ```sh
 brew uninstall --cask marcomaiermm/tap/opensprint
 ```
-
-See the [OpenSprint documentation](https://opensprint.marcocodes.com/) for the app and CLI.
