@@ -1,6 +1,6 @@
 cask "opensprint" do
-  version "0.11.0"
-  sha256 "ebfc456e0a0529568f2901456098f3433386a0eb1b895f92906bccfff13e29d7"
+  version "0.12.0"
+  sha256 "5c64f9404c5f4913c27c80c3ab16be14f14e579d6198a72a9c8d2a1d260e9080"
 
   url "https://pkgs.marcomaier.dev/opensprint/macos/OpenSprint-#{version}-arm64.zip?homebrew=1"
   name "OpenSprint"
